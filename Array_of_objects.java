@@ -23,9 +23,13 @@ public class Array_of_objects{
             students[0]=s1;
             students[1]=s2;
             students[2]=s3;
-            for (int i=0;i<students.length;i++)
+            /*for (int i=0;i<students.length;i++)
             {
                 System.out.println(students[i].name);
+            }*/
+            for (Student stud: students)
+            {
+                System.out.println(stud.name);
             }
         }
     }}
