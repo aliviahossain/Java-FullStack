@@ -11,9 +11,9 @@ class Human
 	{
 		return age;
 	}
-	public void SetAge(int a)
+	public void SetAge(int age)
 	{
-		age=a;
+		this.age=age;
 	}
 	
 	
@@ -27,7 +27,7 @@ class Human
 	}
 }
 
-public class Demo {
+public class Encapsulation {
 	public static void main(String[] args) throws ClassNotFoundException
 	{
 		Human obj=new Human();

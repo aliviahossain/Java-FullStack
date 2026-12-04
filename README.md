@@ -1,4 +1,10 @@
 # Java-FullStack
+Terminal commands:
+```
+javac classname.java
+java classname
+```
+
 Java application is platform independent, but it runs on JVM which itself is platform dependent.
 
 Java code -> JavaC (Compiler) -> byte code -> JVM (looks for main method and is a part of JRE and JRE is part of JDK)
@@ -13,3 +19,9 @@ Strings are immutable, and they are a object. When a string is manipulated only 
 
 String Buffers & String Builders -> Mutable String
 String Buffer & String Builder difference: String Buffer is Thread safe, but string builder is not.
+
+Static variables are shared by all objects. You change attribute of one object, it will reflect on other objects as well. Hence static variables are preferred be accessed by class name.
+
+this keyword is used to refer to thew current object.
+
+Constructor is used to set default values (or pass default values for parameterised constructor) for objects.
