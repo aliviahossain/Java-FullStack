@@ -25,3 +25,8 @@ Static variables are shared by all objects. You change attribute of one object, 
 this keyword is used to refer to thew current object.
 
 Constructor is used to set default values (or pass default values for parameterised constructor) for objects.
+
+Multiple Inheritance is not supported in Java.
+
+Object calls constructor of both - child and parent class, because super() method is present by default.
+
