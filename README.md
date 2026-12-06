@@ -30,3 +30,19 @@ Multiple Inheritance is not supported in Java.
 
 Object calls constructor of both - child and parent class, because super() method is present by default.
 
+"package tools" -> puts the classes in folder
+"import tools.classname -> imports the packages to outer classes.
+
+Make methods but not variables (unless you want) as public to be accessed outside the package.
+Private variables can be accesed only inside the same class (not outside even if package is same)
+Default is accessible only in the same package.
+Protected can be used in same package + only sub-classes of outside package.
+
+Overloading -> Compile time polymorphism.
+Overriding -> Run time polymorphism.
+
+final variable -> constants
+final class -> inheritance not possible
+final method -> method overriding not possible
+
+Java is not purely Object Oriented Programming since it uses primitive types with fixed size (int, float, etc.), and they are not Objects with heap memory storage. Wrapper classes make them a object framework (int -> Integer , char -> Character)
