@@ -46,3 +46,8 @@ final class -> inheritance not possible
 final method -> method overriding not possible
 
 Java is not purely Object Oriented Programming since it uses primitive types with fixed size (int, float, etc.), and they are not Objects with heap memory storage. Wrapper classes make them a object framework (int -> Integer , char -> Character)
+
+Abstract class can have both - abstract methods and normal methods.
+
+Interface is like a class where all methods are by default public abstract. All variables in Interface are final and static hence they need to be initialized.
+All methods of Interface need to be defined by class or else it becomes abstract class by default.
