@@ -51,3 +51,5 @@ Abstract class can have both - abstract methods and normal methods.
 
 Interface is like a class where all methods are by default public abstract. All variables in Interface are final and static hence they need to be initialized.
 All methods of Interface need to be defined by class or else it becomes abstract class by default.
+
+enum Status is a class and running, pending, failed, success are objects and NAMED CONSTANTS.
